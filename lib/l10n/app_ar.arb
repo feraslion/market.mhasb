@@ -1,0 +1,11 @@
+{
+  "@@locale": "ar",
+  "appName": "النظام المحاسبي",
+  "dashboard": "لوحة التحكم",
+  "chartOfAccounts": "دليل الحسابات",
+  "journalEntries": "قيود اليومية",
+  "generalLedger": "دفتر الأستاذ",
+  "trialBalance": "ميزان المراجعة",
+  "incomeStatement": "قائمة الدخل",
+  "balanceSheet": "الميزانية العمومية"
+}

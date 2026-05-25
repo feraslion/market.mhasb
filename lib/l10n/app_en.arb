@@ -1,0 +1,11 @@
+{
+  "@@locale": "en",
+  "appName": "Accounting System",
+  "dashboard": "Dashboard",
+  "chartOfAccounts": "Chart of Accounts",
+  "journalEntries": "Journal Entries",
+  "generalLedger": "General Ledger",
+  "trialBalance": "Trial Balance",
+  "incomeStatement": "Income Statement",
+  "balanceSheet": "Balance Sheet"
+}
